@@ -15,13 +15,13 @@
 		"elementor",
 		"splide"
 	],
-	"homepage": "https://devmonowar.github.io/general-slider/",
+	"homepage": "https://devmonowar.com/general-slider/",
 	"license": "GPL-2.0-or-later",
 	"authors": [
 		{
 			"name": "Monowar Hossain",
 			"email": "devmonowar@gmail.com",
-			"homepage": "https://devmonowar.github.io/",
+			"homepage": "https://devmonowar.com/",
 			"role": "Developer"
 		}
 	],
@@ -29,7 +29,7 @@
 		"issues": "https://github.com/devmonowar/general-slider/issues",
 		"source": "https://github.com/devmonowar/general-slider",
 		"forum": "https://wordpress.org/support/plugin/general-slider/",
-		"docs": "https://devmonowar.github.io/blog/general-slider-fast-accessible-wordpress-slider/"
+		"docs": "https://devmonowar.com/blog/general-slider-fast-accessible-wordpress-slider/"
 	},
 	"require": {
 		"php": ">=7.4",

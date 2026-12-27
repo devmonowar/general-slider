@@ -1,13 +1,13 @@
 <?php
 /**
  * Plugin Name:       General Slider
- * Plugin URI:        https://devmonowar.github.io/general-slider/
+ * Plugin URI:        https://devmonowar.com/general-slider/
  * Description:        A lightweight, easy-to-use carousel slider. Build reusable sliders and drop them anywhere with a block.
  * Version:           2.3.14
  * Requires at least: 6.0
  * Requires PHP:      7.4
  * Author:            Monowar Hossain
- * Author URI:        https://devmonowar.github.io/
+ * Author URI:        https://devmonowar.com/
  * License:           GPLv2 or later
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain:       general-slider
@@ -31,7 +31,7 @@ define( 'GENERAL_SLIDER_VERSION', '2.3.14' );
 // `general_slider_demo_library_url` filter for dev / staging environments.
 if ( ! defined( 'GS_DEMO_LIBRARY_URL' ) ) {
 	// Short, developer-facing name kept intentionally so it can be overridden in wp-config.php.
-	define( 'GS_DEMO_LIBRARY_URL', 'https://devmonowar.github.io/wp-plugin-demo-library/general-slider/demo-library.json' ); // phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedConstantFound
+	define( 'GS_DEMO_LIBRARY_URL', 'https://devmonowar.com/wp-plugin-demo-library/general-slider/demo-library.json' ); // phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedConstantFound
 }
 
 /**

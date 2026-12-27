@@ -93,8 +93,8 @@ See [`docs/hooks.md`](docs/hooks.md) for the full hook reference with examples.
 
 ## Links
 
-- Plugin page: https://devmonowar.github.io/general-slider/
-- Guide: https://devmonowar.github.io/blog/general-slider-fast-accessible-wordpress-slider/
+- Plugin page: https://devmonowar.com/general-slider/
+- Guide: https://devmonowar.com/blog/general-slider-fast-accessible-wordpress-slider/
 - WordPress.org: https://wordpress.org/plugins/general-slider/
 
 ## Development

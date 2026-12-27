@@ -23,7 +23,7 @@ msgstr ""
 
 #. Plugin URI of the plugin
 #: general-slider.php
-msgid "https://devmonowar.github.io/general-slider/"
+msgid "https://devmonowar.com/general-slider/"
 msgstr ""
 
 #. Description of the plugin
@@ -38,7 +38,7 @@ msgstr ""
 
 #. Author URI of the plugin
 #: general-slider.php
-msgid "https://devmonowar.github.io/"
+msgid "https://devmonowar.com/"
 msgstr ""
 
 #: includes/Assets.php:121

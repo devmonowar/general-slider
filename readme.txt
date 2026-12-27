@@ -16,7 +16,7 @@ General Slider is a fast, modern slider for WordPress. Create a slider once, the
 
 Use it as a hero slider, image carousel, testimonial slider, logo carousel, product showcase or fullscreen banner, in the block editor, with a shortcode, or as an Elementor widget — on any block or classic theme. It's ideal for WooCommerce product sliders, Full Site Editing layouts, portfolios and landing pages.
 
-**[Browse the demo gallery](https://devmonowar.github.io/wp-plugin-demo-library/general-slider/)** — see every ready-made slider you can import in one click · **[Read the full guide](https://devmonowar.github.io/blog/general-slider-fast-accessible-wordpress-slider/)** — setting up a slider, the block and shortcode options, and how the assets stay off pages that have no slider · **[Development on GitHub](https://github.com/devmonowar/general-slider)** — report issues or contribute.
+**[Browse the demo gallery](https://devmonowar.com/wp-plugin-demo-library/general-slider/)** — see every ready-made slider you can import in one click · **[Read the full guide](https://devmonowar.com/blog/general-slider-fast-accessible-wordpress-slider/)** — setting up a slider, the block and shortcode options, and how the assets stay off pages that have no slider · **[Development on GitHub](https://github.com/devmonowar/general-slider)** — report issues or contribute.
 
 = Why General Slider? =
 
@@ -202,7 +202,7 @@ Yes. The plugin provides filters: `general_slider_settings` (a slider's resolved
 
 The Demo Library loads ready-made sliders from an online library so new demos can be added without updating the plugin. It only connects when you open the Demo Library screen or import a demo. See "External services" below.
 
-You can also [browse the demos online](https://devmonowar.github.io/wp-plugin-demo-library/general-slider/) before installing.
+You can also [browse the demos online](https://devmonowar.com/wp-plugin-demo-library/general-slider/) before installing.
 
 = Is this plugin actively maintained? =
 
@@ -210,7 +210,7 @@ Yes. General Slider is actively developed, with regular feature updates and new 
 
 == External services ==
 
-This plugin includes an optional **Demo Library** that loads ready-made sliders from a remote service hosted on GitHub Pages: [devmonowar.github.io/wp-plugin-demo-library](https://devmonowar.github.io/wp-plugin-demo-library/)
+This plugin includes an optional **Demo Library** that loads ready-made sliders from a remote service hosted on GitHub Pages: [devmonowar.com/wp-plugin-demo-library](https://devmonowar.com/wp-plugin-demo-library/)
 
 It connects to this service only when you:
 
@@ -280,7 +280,7 @@ Three behaviour changes to know about: unpublished (draft, pending, private) sli
 * Improved: entries inside an imported .zip are size-checked before being read.
 
 = 2.3.10 =
-* Fixed: the author link on the Plugins screen led back to this plugin's own directory page. It now opens devmonowar.github.io.
+* Fixed: the author link on the Plugins screen led back to this plugin's own directory page. It now opens devmonowar.com.
 * Added: a link to the full guide in the plugin description.
 
 = 2.3.9 =
