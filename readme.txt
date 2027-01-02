@@ -4,7 +4,7 @@ Tags: slider, carousel, slideshow, image slider, responsive slider
 Requires at least: 6.0
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 2.3.14
+Stable tag: 2.3.15
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -223,6 +223,9 @@ These are plain, read-only requests for files. No personal data is collected or 
 
 == Upgrade Notice ==
 
+= 2.3.15 =
+Link update only — plugin, author and demo links now point to devmonowar.com. No settings change needed.
+
 = 2.3.14 =
 Compatibility release for WordPress 7.2. No settings change needed.
 
@@ -246,6 +249,9 @@ Three behaviour changes to know about: unpublished (draft, pending, private) sli
 10. Background video slides — muted, looped video behind your content (animated).
 
 == Changelog ==
+
+= 2.3.15 =
+* Updated: plugin, author and demo links now point to devmonowar.com. No functional changes.
 
 = 2.3.14 =
 * Tested with WordPress 7.2 and Elementor 4.4.3. No functional changes.
